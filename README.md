@@ -25,8 +25,8 @@ Most confused class pairs in both models: **cat ↔ dog**, **automobile ↔ truc
 ## Pipeline
 
 1. **Data** — CIFAR-10 (60k images) recombined and split 60/20/20 (train/val/test), stratified by class. Pixel normalisation to [0, 1].
-2. **Augmentation** — random flips, rotation, zoom, translation
-3. **Models** — Keras Sequential API, two architectures trained side-by-side
+2. **Augmentation** — random horizontal flips, rotation, translation
+3. **Models** — two architectures defined in [`models.py`](models.py) (Keras functional API)
 4. **Training** — Adam optimiser, EarlyStopping + ReduceLROnPlateau callbacks
 5. **Evaluation** — accuracy, confusion matrices, misclassification analysis on test set
 
